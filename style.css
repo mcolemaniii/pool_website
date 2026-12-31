@@ -812,6 +812,34 @@ footer img{
     position: absolute;
     left: -9999px;
 }
+
+.ad-landing-form-error{
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #9b2c2c;
+}
+
+.ad-landing-form-error a,
+.ad-landing-form-success a{
+    color: var(--teal-dark);
+    font-weight: 600;
+}
+
+.ad-landing-form button:disabled{
+    opacity: 0.7;
+    cursor: wait;
+}
+
+.ad-landing-form-success h2{
+    margin-bottom: 4px;
+}
+
+.ad-landing-form[hidden],
+.ad-landing-form-error[hidden],
+.ad-landing-form-success[hidden]{
+    display: none;
+}
  
 /* Reviews: only the quote text needs adding to existing .review-card */
 .ad-landing .review-card p{

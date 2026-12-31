@@ -45,7 +45,7 @@
  
             <div class="ad-landing-right-side" id="quote">
                 <!-- Copy the action (and any hidden fields) from the form in getquote.html -->
-                <form class="ad-landing-form" action="https://formspree.io/f/xdeodoay" method="POST">
+                <form class="ad-landing-form" id="quoteForm" action="https://formspree.io/f/xdeodoay" method="POST">
                     <h2>Get Your Free Pool Service Quote</h2>
                     <p class="ad-landing-form-note">We'll contact you to schedule a free pool evaluation.</p>
  
@@ -72,9 +72,19 @@
                     </div>
  
                     <input class="ad-landing-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+                    <p class="ad-landing-form-error" id="quoteFormError" hidden role="alert">
+                        Sorry, we couldn't send your request. Please try again, or call
+                        <a href="tel:+13185886705">(318) 588-6705</a>.
+                    </p>
  
                     <button type="submit" class="btn btn-primary">GET MY FREE QUOTE</button>
                 </form>
+                <div class="ad-landing-form ad-landing-form-success" id="quoteFormSuccess" hidden>
+                    <h2>Thank you</h2>
+                    <p class="ad-landing-form-note">We received your quote request. We'll contact you to schedule a free pool evaluation.</p>
+                    <p class="ad-landing-form-note">If you need us sooner, call <a href="tel:+13185886705">(318) 588-6705</a>.</p>
+                </div>
             </div>
         </section>
  
@@ -194,5 +204,6 @@
  
         gtag('config', 'G-51X6MR22NM');
         </script>
+        <script src="script.js"></script>
     </body>
 </html>
