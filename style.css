@@ -812,6 +812,50 @@ footer img{
     position: absolute;
     left: -9999px;
 }
+
+.ad-landing-form-body{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.ad-landing-form-body[hidden],
+.ad-landing-form-success[hidden],
+.ad-landing-form-error[hidden]{
+    display: none;
+}
+
+.ad-landing-form-success h2{
+    margin-bottom: 12px;
+}
+
+.ad-landing-form-success p{
+    margin: 0 0 12px;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #5b6b7c;
+}
+
+.ad-landing-form-success a,
+.ad-landing-form-error a{
+    color: var(--teal-dark);
+    font-weight: 700;
+}
+
+.ad-landing-form-error{
+    margin: 0;
+    padding: 12px 14px;
+    background: #fdecea;
+    color: #8a1c13;
+    border-radius: 4px;
+    font-size: 14px;
+    line-height: 1.45;
+}
+
+.ad-landing-form .btn:disabled{
+    opacity: 0.75;
+    cursor: wait;
+}
  
 /* Reviews: only the quote text needs adding to existing .review-card */
 .ad-landing .review-card p{
