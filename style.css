@@ -1063,3 +1063,56 @@ footer img{
     gap: 48px;
     padding: 64px 40px;
 }
+/* Text message consent on the quote form, and the privacy and terms pages */
+.ad-landing-form .ad-landing-consent{
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.ad-landing-form .ad-landing-consent input{
+    flex: none;
+    width: 20px;
+    height: 20px;
+    margin: 0;
+}
+
+.ad-landing-form .ad-landing-consent label{
+    margin: 0;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.45;
+}
+
+.ad-landing-consent-links{
+    margin: 0;
+    font-size: 12px;
+}
+
+.ad-landing-consent-links a,
+.legal a{
+    color: var(--teal-dark);
+}
+
+.footer-copy a{
+    color: inherit;
+}
+
+.legal{
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 48px 24px;
+    color: var(--navy);
+    line-height: 1.6;
+}
+
+.legal h1,
+.legal h2{
+    text-align: left;
+    letter-spacing: 0;
+}
+
+.legal h2{
+    font-size: 20px;
+    margin: 28px 0 8px;
+}
